@@ -37,7 +37,7 @@
     "@types/react-dom": "^19.2.3",
     "@types/react-router-dom": "^5.3.3",
     "@vitejs/plugin-react": "^5.1.2",
-    "concurrently": "^9.2.1",
+    "concurrently": "^9.2.4",
     "dotenv": "^17.2.3",
     "eslint": "^9.39.2",
     "glob": "^13.0.0",
